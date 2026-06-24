@@ -1,0 +1,6 @@
+{
+  "name": "Systematic Research Assistant",
+  "description": "An expert research platform for systematic reviews: generates queries, retrieves and screens PubMed literature, extracts PICO characteristics, and synthesizes publication-ready evidence reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

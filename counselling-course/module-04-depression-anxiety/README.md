@@ -49,7 +49,7 @@ By the end of this module learners will be able to:
 
 | Session | Title | Hours | Format | Lesson file |
 |---|---|---|---|---|
-| 1 | Student mental health: epidemiology and how depression and anxiety present on campus | 2 | Lecture + case discussion | [session-01](lessons/session-01-student-mental-health-epidemiology.md) |
+| 1 | Student mental health: epidemiology and how depression and anxiety present on campus | 1.5 | Lecture + case discussion | [session-01](lessons/session-01-student-mental-health-epidemiology.md) |
 | 2 | Depressive disorders and differential diagnosis (sadness, burnout, grief) | 2.5 | Lecture + case discussion | [session-02](lessons/session-02-depressive-disorders-differential.md) |
 | 3 | Anxiety disorders, test/performance anxiety, health anxiety and OCD | 2.5 | Lecture + case discussion | [session-03](lessons/session-03-anxiety-disorders-ocd.md) |
 | 4 | Measurement-based care: PHQ-9, GAD-7 and linking to risk screening | 2 | Skills lab | [session-04](lessons/session-04-measurement-based-care.md) |

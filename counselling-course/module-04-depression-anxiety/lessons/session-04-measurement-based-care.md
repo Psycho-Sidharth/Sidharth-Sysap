@@ -140,7 +140,16 @@ When scores and clinical impression disagree, explore the difference rather than
 - Explain to students who can access their records and that academic departments cannot. Mention any legal limits to confidentiality.
 - Aggregate, anonymised outcome data can support service evaluation and funding bids.
 
-### 9. Scoring practice examples (for self-study)
+### 9. Common pitfalls in practice
+
+- **Collecting but not using scores.** If scores are never discussed, students quickly see the forms as bureaucracy and answer carelessly. Always spend at least a minute on them.
+- **Over-interpreting single data points.** One higher score during exam week may reflect a predictable stressor rather than treatment failure. Look at the trend, and ask.
+- **Treating cut-offs as diagnoses.** A PHQ-9 of 11 indicates probable depression that warrants assessment. It is not a diagnosis by itself.
+- **Missing items.** If an item is skipped, ask about it. Do not guess or prorate without a policy for doing so.
+- **Forgetting the functional question.** Two students with the same score can differ greatly in impairment.
+- **Unreviewed online forms.** Pre-session online questionnaires must have a protocol for review, especially of item 9, before or at the start of the appointment.
+
+### 10. Scoring practice examples (for self-study)
 
 | Form | Item scores (1–9) | Total | Interpretation |
 |---|---|---|---|

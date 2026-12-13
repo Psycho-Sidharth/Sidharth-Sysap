@@ -66,6 +66,21 @@ Consider the following when allocating a step:
 
 **Step down when:** the student is improving and needs consolidation, for example moving from individual therapy to a relapse-prevention group or booster sessions.
 
+### 3a. Shared decision-making in practice
+
+NG222 puts shared decision-making at the heart of treatment choice. In practice that means setting out the options, their likely benefits and burdens, and the student's preferences, then agreeing a plan together:
+
+> **Counsellor:** "From what you've told me and your scores, you're experiencing a moderate level of depression. There are a few options that tend to work well. One is a six-week group that teaches practical skills. Another is a guided self-help programme with short check-ins with me every two weeks. A third is a course of individual sessions, which has a wait of about four weeks. Some people also choose to see a doctor about medication alongside any of these. What appeals to you, and what might get in the way?"
+
+Record the options discussed and the student's choice. If a student declines a recommended higher-intensity option, respect their choice, agree how you will monitor, and set clear criteria for revisiting it ("If your score goes above 15, or you notice thoughts of harming yourself, let's talk again straight away").
+
+**Common pitfalls in stepped-care services:**
+
+- Making everyone climb from Step 1 regardless of severity ("step-by-step bureaucracy").
+- Offering Step 2 resources without any follow-up, so non-responders are lost.
+- Allocating by waiting-list length rather than clinical need.
+- Forgetting to step *down*, which keeps improving students in scarce individual slots.
+
 ### 4. Single-session and brief models
 
 In many counselling services a large proportion of students attend only once or twice, often because they got what they needed. Talmon (1990) argued that clinicians should treat every first session as if it might be the last. Single-session thinking does **not** mean offering only one session. It means making each session complete in itself.

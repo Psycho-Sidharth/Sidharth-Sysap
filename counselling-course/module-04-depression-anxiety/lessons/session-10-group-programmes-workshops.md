@@ -104,7 +104,25 @@ A **low-mood group** follows a similar structure using BA (monitoring, values, s
 - *Distress in the session:* the co-facilitator offers a pause or a step outside, using grounding.
 - *Breaching confidentiality:* revisit the agreement, and follow up individually.
 
-### 7. Evaluation and service learning
+### 7. Worked example: opening a closed low-mood group (session 1)
+
+> **Facilitator:** "Welcome, everyone. Over the next six weeks we'll be learning practical skills that research shows help with low mood. You don't have to share anything personal you don't want to. Many people find it helps just to hear that others are dealing with similar things. Before we begin, let's agree how we'll work together. What would help this feel like a safe group for you?"
+
+Write the group's suggestions on a flipchart and add any essentials that are missing: confidentiality and its limits, the right to pass, and respect. Then:
+
+> **Facilitator:** "One limit of confidentiality is important. If either of us is worried about someone's safety, we'll speak with that person privately afterwards. That's about looking after each other."
+
+Follow with a brief, structured round: name, course, and "one thing you'd like to be different by the end of the group". Then give psychoeducation on the low-mood spiral, completed collaboratively on the whiteboard with examples from the room (anonymised, offered voluntarily). Close with the homework rationale ("Activity monitoring is the foundation of the next five weeks") and a 2-minute settling practice. Co-facilitators then debrief for 15 minutes: Who seemed withdrawn? Any risk indicators on the PHQ-9 forms that need individual follow-up today? What will we adjust next week?
+
+### 8. Cultural adaptation of groups
+
+- **Language and examples:** use examples that match the group (hostel life, family expectations, local exam systems, faith festivals) and avoid assuming one cultural norm about independence from family.
+- **Gender and identity:** some students will prefer single-gender groups or groups for specific communities, such as international students, LGBTQ+ students, or postgraduate researchers. Identity-specific groups can increase safety and attendance.
+- **Disclosure norms:** in cultures where discussing personal difficulties with strangers is uncomfortable, use third-person case examples ("A student called Sam...") and skills practice rather than personal sharing.
+- **Timing:** avoid prayer times, major festivals and exam weeks. Offer online options for commuting students.
+- **Co-production:** involving student representatives or peer mentors in designing workshop content improves relevance and reduces stigma.
+
+### 9. Evaluation and service learning
 
 - Attendance and completion rates.
 - Pre/post PHQ-9/GAD-7 (closed groups).

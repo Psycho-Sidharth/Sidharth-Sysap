@@ -13,7 +13,7 @@ By the end of this session learners will be able to:
 
 ## Duration & format
 
-**2 hours**: lecture (60 min) + case discussion and small-group work (60 min). Face-to-face or live online.
+**1.5 hours**: lecture (50 min) + case discussion and small-group work (40 min). Face-to-face or live online.
 
 ## Pre-session reading / self-study (approx. 45 minutes)
 
@@ -128,17 +128,16 @@ Depression, anxiety (especially panic disorder and comorbid depression), substan
 | 13 | Barriers to help-seeking | Stigma, fear, waits; Service-level solutions | Small-group brainstorm follows. |
 | 14 | Always screen for risk | Depression and anxiety raise risk; Ask directly; Module 5 pathway | Repeat as the module-wide rule. |
 
-## In-class activities (minute-by-minute facilitator plan, 120 min)
+## In-class activities (minute-by-minute facilitator plan, 90 min)
 
 | Time (min) | Activity | Facilitator notes |
 |---|---|---|
-| 0–10 | Welcome, introductions, scope notice, ground rules | Confidentiality of case material shared in class; de-identify everything. |
-| 10–40 | Lecture: epidemiology and risk factors (slides 1–6) | Add local data if available. |
-| 40–55 | Think-pair-share: pre-session list of ten presenting complaints | Pairs map each complaint to two or more possible underlying problems. |
-| 55–80 | Lecture: student presentations, worked example (slides 7–11) | Live-demonstrate the "What's the point?" follow-up question. |
-| 80–90 | Break | |
-| 90–110 | Small groups: barriers to help-seeking in *our* institution; three actions | Each group writes three concrete actions on a flipchart or shared document. |
-| 110–120 | Plenary, key takeaways, forum task, preview of Session 2 | Collect action lists for the service lead. |
+| 0–8 | Welcome, introductions, scope notice, ground rules | Confidentiality of case material shared in class; de-identify everything. |
+| 8–33 | Lecture: epidemiology and risk factors (slides 1–6) | Add local data if available. |
+| 33–45 | Think-pair-share: pre-session list of ten presenting complaints | Pairs map each complaint to two or more possible underlying problems. |
+| 45–70 | Lecture: student presentations, worked example, culture, barriers (slides 7–14) | Live-demonstrate the "What's the point?" follow-up question. |
+| 70–83 | Small groups: barriers to help-seeking in *our* institution; three actions | Each group writes three concrete actions on a flipchart or shared document. |
+| 83–90 | Plenary, key takeaways, forum task, preview of Session 2 | Collect action lists for the service lead. |
 
 ## Knowledge check
 

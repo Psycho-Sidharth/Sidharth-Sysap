@@ -85,6 +85,18 @@ Record the consent in the clinical notes.
 >
 > **Counsellor:** "Thanks for calling. Without discussing any particular student's details, here's what usually helps: reach out privately, say what you've noticed without judgement, ask how they are, and mention that the counselling cell can help. Offer to walk them over or give them the booking link. If they say anything about not wanting to live or harming themselves, or you're very worried about their safety, contact us or the emergency number right away and don't leave them alone if the risk seems imminent. Would it help if I sent you our referral guide?"
 
+### 5a. Leave of absence and supported return
+
+Sometimes the best option during a severe episode is a temporary break from study (an interruption, suspension or medical leave of absence, depending on local terminology). The counsellor's role is to help the student weigh the options and understand the implications for fees, visas (for international students), housing, funding and continued access to support. Avoid making the decision for them. A supported return plan typically includes:
+
+- a pre-return meeting with student support and, with consent, the academic department
+- a phased or reduced timetable where possible
+- agreed adjustments
+- a booked counselling review in the first two weeks
+- an updated relapse-prevention plan and, if relevant, safety plan
+
+Students on leave may lose access to university services, so arrange **community or primary-care support for the period away** and a clear point of contact. For international students, check visa conditions with the international student office before recommending leave.
+
 ### 6. Relapse prevention
 
 **Why:** depression is often recurrent. The risk of another episode rises with each episode and is higher with residual symptoms. Anxiety disorders also fluctuate, especially under stress. University life has predictable high-risk periods.

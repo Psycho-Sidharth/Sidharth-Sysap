@@ -1,0 +1,145 @@
+// Module 6 — Interpersonal Relationship (IPR) Issues in Student Life
+// Knowledge quiz, 20 MCQs, Moodle GIFT format
+// Import via Question bank > Import > GIFT format. Suggested category below.
+
+$CATEGORY: M6 Interpersonal Relationships
+
+::Q1:: In adult attachment research, attachment is most commonly measured along which two dimensions? {
+~Extraversion and neuroticism#Personality traits, not attachment dimensions.
+=Anxiety and avoidance#Correct. Contemporary research uses the continuous dimensions of attachment anxiety and avoidance.
+~Dependence and independence#Not the standard attachment dimensions.
+~Trust and intimacy#Related concepts, but not the two standard dimensions.
+}
+
+::Q2:: The two core functions of an attachment figure are {
+~discipline and reward#These are parenting practices, not attachment functions.
+=safe haven and secure base#Correct. Bowlby described the attachment figure as a safe haven and a secure base for exploration.
+~modelling and reinforcement#These are social learning concepts.
+~protection and provision#Too general; the attachment functions are safe haven and secure base.
+}
+
+::Q3:: A student keeps checking his partner's online status and cannot concentrate until she replies. This most suggests {
+~high attachment avoidance with deactivating strategies#Avoidance involves distancing, not monitoring.
+=high attachment anxiety with hyperactivating strategies#Correct. Monitoring and reassurance-seeking are hyperactivating strategies.
+~secure attachment#Secure attachment is not associated with this level of distress and checking.
+~coercive control by the partner#Nothing in the scenario indicates the partner is controlling him.
+}
+
+::Q4:: Which IPT problem area best fits a first-year student whose depression began after moving from home to a hostel in another state? {
+~Grief#Grief in IPT concerns the death of a significant person.
+~Role dispute#No dispute with a significant other is described.
+=Role transition#Correct. A major life change with difficulty adapting is a role transition.
+~Interpersonal deficits#This applies to chronically impoverished relationships without an acute event.
+}
+
+::Q5:: In IPT, a role dispute in which the parties have stopped negotiating and there is simmering resentment is at which stage? {
+~Renegotiation#Renegotiation means the parties are still actively discussing.
+=Impasse#Correct. Discussion has stopped and resentment is silent.
+~Dissolution#Dissolution means the relationship is irretrievably ending.
+~Transition#Transition is a separate problem area, not a dispute stage.
+}
+
+::Q6:: Which statement best reflects Stark's concept of coercive control? {
+~It always includes severe physical violence#Coercive control may involve little or no physical violence.
+=It is a pattern of domination including isolation, intimidation, degradation and regulation of daily life, which may involve little or no physical violence#Correct.
+~It refers only to financial abuse#Economic control is one element among several.
+~It is a mutual pattern of conflict for which both partners are equally responsible#Coercive control is one-directional domination, not mutual conflict.
+}
+
+::Q7:: A student discloses that her partner checks her phone, pushed her last week and once choked her. What is the most appropriate next step? {
+~Offer a joint session with her partner to improve communication#Couple work is contraindicated where abuse is present.
+~Advise her firmly to end the relationship today#Directing her to leave disregards autonomy and separation can increase risk.
+=Validate, assess danger (treating strangulation as a high-danger indicator), screen for suicide risk and collaboratively develop a safety plan and discuss referral options#Correct. This is a survivor-centred LIVES response.
+~Arrange mediation through the hostel warden#Mediation is contraindicated where abuse is present.
+}
+
+::Q8:: What does the "E" in the WHO LIVES framework stand for? {
+~Evaluate#Incorrect.
+~Educate#Incorrect.
+=Enhance safety#Correct. LIVES stands for Listen, Inquire, Validate, Enhance safety, Support.
+~Escalate#Incorrect.
+}
+
+::Q9:: A student whose partner monitors her phone wants to remove suspected spyware immediately. What is the best guidance? {
+~Remove it immediately and change all passwords#Abrupt changes can alert the abuser and escalate risk.
+~Ignore it because spyware is rare#Technology-facilitated abuse is common and must be taken seriously.
+=Plan device safety with her first, considering that sudden changes might alert the partner and escalate risk, and use a safe device to seek help#Correct.
+~Confront the partner in a joint session#Joint sessions are contraindicated where abuse is present.
+}
+
+::Q10:: A student is being threatened with the release of intimate images unless he pays money. Which response is MOST appropriate? {
+~Advise him to pay quickly to make it stop#Paying usually leads to further demands.
+=Reassure him it is not his fault, advise not to pay or send more, preserve evidence, use reporting routes and screen for suicide risk immediately#Correct. Sextortion is an emergency associated with acute suicide risk.
+~Tell him to delete all his social media and wait#Deleting may destroy evidence and does not address risk.
+~Arrange for him to meet the person to negotiate#This is unsafe.
+}
+
+::Q11:: Which of the following is a contraindication to roommate mediation? {
+~The roommates disagree about cleaning schedules#A behavioural dispute suited to mediation.
+=One roommate is a senior who has been ragging the other#Correct. Ragging involves abuse and a power imbalance.
+~Both roommates are willing but nervous#Nervousness is not a contraindication.
+~The roommates have different religious practices#Differences can be negotiated respectfully.
+}
+
+::Q12:: Olweus's definition of bullying includes intentional harm, repetition and {
+~physical violence#Bullying can be verbal, relational or online.
+=a power imbalance#Correct.
+~an online component#Bullying can occur offline.
+~more than one perpetrator#A single person can bully.
+}
+
+::Q13:: In interest-based mediation, which is an example of an INTEREST rather than a position? {
+~"Lights off at 11 p.m."#This is a position.
+~"No guests ever"#This is a position.
+="I need enough sleep before my 8 a.m. labs"#Correct. It states the underlying need.
+~"She has to move out"#This is a position.
+}
+
+::Q14:: When working with a student from a collectivist family who calls home daily, the most clinically useful question is {
+~how quickly the student can become independent of the family#This imposes an individualist norm.
+=whether the student can hold and voice their own needs within the family, and what happens when they differ#Correct.
+~whether the parents should be asked to call less#This presumes a problem without assessment.
+~whether the student is enmeshed because of the frequency of contact#Frequency alone does not indicate enmeshment.
+}
+
+::Q15:: Ryan et al. (2009) found that LGB young adults who reported high levels of family rejection in adolescence {
+~showed no difference in outcomes from those with low rejection#Incorrect.
+=had substantially higher rates of attempted suicide, depression and substance use#Correct.
+~were more likely to change their sexual orientation#Incorrect and inconsistent with the evidence.
+~had better academic outcomes#Incorrect.
+}
+
+::Q16:: Gottman's antidote to contempt is {
+~gentle start-up#This is the antidote to criticism.
+~taking responsibility#This is the antidote to defensiveness.
+=building a culture of appreciation and respect#Correct.
+~physiological self-soothing#This is the antidote to stonewalling.
+}
+
+::Q17:: The four components of Nonviolent Communication are {
+=observations, feelings, needs, requests#Correct.
+~describe, express, specify, consequences#This is the DESC assertiveness script.
+~listen, inquire, validate, support#These are elements of WHO LIVES.
+~situation, behaviour, impact, request#This is a feedback model, not NVC.
+}
+
+::Q18:: A student whose secret same-sex relationship has ended, and who cannot tell family or friends, is most likely experiencing {
+~complicated bereavement, which applies only after a death#Incorrect.
+=disenfranchised grief#Correct. Grief that is not socially recognised or openly mourned.
+~adjustment disorder by definition#A diagnosis requires assessment; this is not automatic.
+~avoidant attachment#Not indicated by the scenario.
+}
+
+::Q19:: According to the Dual Process Model of grief, healthy grieving involves {
+~moving through fixed stages in order#The DPM is not a stage model.
+~continuous focus on the loss until acceptance#Constant loss focus can indicate being stuck.
+=oscillation between loss-orientation and restoration-orientation#Correct.
+~avoiding thoughts of the loss to protect functioning#Persistent avoidance can complicate grief.
+}
+
+::Q20:: Regarding couple sessions in a university counselling cell, which is correct? {
+~Couple sessions should be offered whenever requested#Screening and remit must be considered first.
+=Each partner should be screened individually for abuse before any conjoint work, and a secrets policy should be agreed in advance#Correct.
+~If one partner is already your individual client, no special considerations apply#This creates a risk of alliance imbalance and confidentiality conflicts.
+~Couple records automatically belong to the partner who initiated contact#Joint records require both partners' consent and clear agreements.
+}

@@ -1,0 +1,166 @@
+// Module 3 - De-escalation and Crisis Intervention
+// Knowledge quiz, 20 multiple-choice questions (single best answer)
+// Moodle GIFT import format. Correct answers are marked with = and incorrect with ~
+// Feedback after # is shown for the answer chosen. General feedback follows ####
+
+$CATEGORY: $course$/Module 3 De-escalation and Crisis Intervention/Knowledge quiz
+
+::M3 Q01 Crisis definition::Which statement best defines a psychological crisis? {
+~Any event that is objectively severe, such as a death or disaster #Incorrect. Crisis is defined by perception, not by the event alone.
+=A state in which a person perceives an event as exceeding their current resources and coping #Correct. Crisis is defined by the person's perception that an event exceeds their coping.
+~A long-standing mental disorder that has suddenly worsened #Incorrect. A crisis is a time-limited disequilibrium, not a chronic disorder.
+~A situation in which a person is physically violent #Incorrect. Violence may occur in a crisis but does not define it.
+####Crisis is defined by the person's perception that an event exceeds their coping, not by the event's objective severity (James and Gilliland).
+}
+
+::M3 Q02 Escalation cycle::In which phase of the escalation cycle is verbal de-escalation most likely to succeed? {
+=Trigger and escalation #Correct. De-escalation works best before loss of control.
+~Crisis #Incorrect. In the crisis phase the priority is safety and getting help.
+~Recovery #Incorrect. In recovery the priority is space, time and monitoring.
+~Post-crisis depression #Incorrect. This phase calls for support, reconnection and risk reassessment.
+####De-escalation works best before loss of control; in the crisis phase the priority is safety.
+}
+
+::M3 Q03 Recovery phase::A student who threw a chair 10 minutes ago is now sitting quietly. What is the most appropriate next step? {
+~Explain the disciplinary consequences while the student is calm #Incorrect. Discussing consequences during recovery can re-trigger escalation.
+=Give time and space, offer water, and continue to monitor #Correct. Recovery is fragile and arousal remains high.
+~Leave the student alone because the crisis is over #Incorrect. The crisis may not be over, and risk must be reassessed.
+~Ask the student to explain exactly why they threw the chair #Incorrect. Why questions feel accusatory and can re-trigger escalation.
+####Recovery is fragile and arousal stays high; discussing consequences or asking why can re-trigger escalation.
+}
+
+::M3 Q04 Predictors of violence::Which factor is the strongest single predictor of future violence? {
+~Male gender #Incorrect.
+~Young age #Incorrect.
+=A history of violence #Correct.
+~A diagnosis of depression #Incorrect.
+####A history of violence is consistently the strongest single predictor of future violence.
+}
+
+::M3 Q05 Medical causes::Which feature most strongly suggests that a student's agitation has a medical cause? {
+~Raised voice and swearing #Incorrect. These are common behavioural signs of agitation.
+=Fluctuating level of consciousness and disorientation to time and place #Correct. These are red flags for delirium or other medical causes.
+~Anger about an exam result #Incorrect. This suggests a psychological precipitant.
+~Pacing in the waiting room #Incorrect. This is a common behavioural sign of agitation.
+####Fluctuating consciousness and disorientation are red flags for delirium or other medical causes and require medical assessment.
+}
+
+::M3 Q06 One communicator::According to Project BETA, who should talk to an agitated student? {
+~Everyone present, so the student feels supported #Incorrect. Several voices overwhelm and threaten an agitated person.
+~The most senior person present, always #Incorrect. The communicator should be the person best placed to engage, not necessarily the most senior.
+=One designated person, while others manage the environment #Correct.
+~Security staff, because they have authority #Incorrect. Visible authority can increase threat.
+####BETA recommends one communicator; others step back and manage the environment.
+}
+
+::M3 Q07 Agreeing with the odds::Which is an example of "agreeing with the odds"? {
+~"You've been waiting for two hours." #Incorrect. This is agreeing with the truth.
+~"Everyone deserves to be treated fairly." #Incorrect. This is agreeing in principle.
+="Most students would be angry if this happened to them." #Correct.
+~"I see it differently, but I understand your view." #Incorrect. This is agreeing to disagree.
+####Agreeing with the odds acknowledges that many others would feel the same way.
+}
+
+::M3 Q08 Limit-setting::Which statement is the best example of limit-setting in line with BETA? {
+~"If you shout again I'm calling security." #Incorrect. This is a threat.
+~"Calm down or leave." #Incorrect. This is dismissive and provocative.
+="I want to help you, and I can't do that while you're shouting. Can you sit for a moment so we can sort this out?" #Correct.
+~"You're being unreasonable and childish." #Incorrect. Insults escalate.
+####Limits are stated calmly, linked to a wish to help, and coach the student; threats and insults escalate.
+}
+
+::M3 Q09 Room safety::Which room arrangement is safest for crisis work? {
+~The student's chair nearest the door and the counsellor at the back of the room #Incorrect. The counsellor could be trapped.
+=Both counsellor and student have an unobstructed route to an exit, with no desk barrier #Correct.
+~A locked door to protect confidentiality #Incorrect. Locked doors trap people and increase risk.
+~A large desk between counsellor and student at all times #Incorrect. Desk barriers can trap the counsellor and feel formal.
+####Neither party should feel trapped; desk barriers and locked doors increase risk.
+}
+
+::M3 Q10 Trauma-informed principles::Which of the following is NOT one of SAMHSA's six principles of a trauma-informed approach? {
+~Safety #Incorrect. Safety is one of the six principles.
+~Empowerment, voice and choice #Incorrect. This is one of the six principles.
+~Trustworthiness and transparency #Incorrect. This is one of the six principles.
+=Compliance and control #Correct. Compliance and control are contrary to a trauma-informed approach.
+####The six principles are safety; trustworthiness and transparency; peer support; collaboration and mutuality; empowerment, voice and choice; cultural, historical and gender issues.
+}
+
+::M3 Q11 PFA action principles::What are the three action principles of WHO Psychological First Aid? {
+~Assess, Refer, Follow up #Incorrect.
+=Look, Listen, Link #Correct.
+~Stabilise, Acknowledge, Facilitate #Incorrect. These are the first steps of SAFER-R.
+~Safety, Calm, Hope #Incorrect. These are among the five essential elements of Hobfoll et al.
+####WHO PFA's action principles are Look, Listen and Link, preceded by Prepare.
+}
+
+::M3 Q12 What PFA is not::Which of the following is Psychological First Aid NOT? {
+~Practical, non-intrusive support #Incorrect. This is part of PFA.
+~Help to meet basic needs #Incorrect. This is part of PFA.
+=Psychological debriefing that requires people to recount the event in detail #Correct.
+~Connecting people with loved ones and services #Incorrect. This is part of PFA.
+####PFA does not involve pressing people to recount events; that describes psychological debriefing.
+}
+
+::M3 Q13 Roberts model::What is the first stage of Roberts' seven-stage crisis intervention model? {
+~Develop and implement an action plan #Incorrect. This is stage 6.
+~Explore feelings and emotions #Incorrect. This is stage 4.
+=Plan and conduct a thorough biopsychosocial and lethality or imminent-danger assessment #Correct.
+~Plan follow-up #Incorrect. This is stage 7.
+####Roberts' model begins with a biopsychosocial and lethality or imminent-danger assessment.
+}
+
+::M3 Q14 SAFER-R::In the SAFER-R model, what does the final "R" stand for? {
+~Reassurance or relaxation #Incorrect.
+=Recovery or referral #Correct.
+~Reporting or recording #Incorrect.
+~Resilience or reflection #Incorrect.
+####SAFER-R ends with Recovery or Referral, assessing functioning and linking to further care.
+}
+
+::M3 Q15 Alcohol poisoning::A student is drowsy after heavy drinking, vomiting, and breathing slowly and irregularly. What is the first priority? {
+~Give strong coffee and walk them around #Incorrect. This does not help and may cause harm.
+~Let them sleep it off in their room #Incorrect. Unmonitored sleep can be fatal.
+=Call emergency medical services and place them in the recovery position, staying with them #Correct.
+~Carry out a brief intervention about their drinking #Incorrect. Counselling waits until the student is medically safe and sober.
+####These are signs of alcohol poisoning, a medical emergency; never leave the person alone.
+}
+
+::M3 Q16 Acute psychosis::A student with suspected acute psychosis says the lights are spying on him. What is the best response? {
+~"That's impossible. Lights can't spy on anyone." #Incorrect. Arguing with delusions increases distress.
+~"Yes, I've noticed that too." #Incorrect. This colludes with the delusion.
+="That sounds really frightening. Would it help if I dimmed the light?" #Correct.
+~Ignore the statement and change the subject #Incorrect. This dismisses the student's fear.
+####Acknowledge the emotion and respond to comfort without arguing with or endorsing the delusion.
+}
+
+::M3 Q17 HIV PEP::A student discloses a sexual assault that happened 36 hours ago. Which statement about HIV post-exposure prophylaxis (PEP) is correct? {
+~It is only useful if started within 6 hours #Incorrect.
+=It should be started as soon as possible and within 72 hours #Correct.
+~It can be started at any time up to two weeks #Incorrect.
+~It is only offered if the student reports to the police #Incorrect. Medical care does not depend on reporting.
+####HIV PEP should be started as soon as possible and within 72 hours; medical care does not depend on reporting.
+}
+
+::M3 Q18 Psychological debriefing::According to NICE guideline NG116, single-session psychological debriefing after a traumatic event should be which of the following? {
+~Offered routinely to everyone exposed #Incorrect.
+~Mandatory for staff but optional for students #Incorrect.
+=Not offered to prevent PTSD #Correct.
+~Offered only within the first hour #Incorrect.
+####NICE NG116 recommends against psychological debriefing to prevent PTSD; offer support, active monitoring and referral instead.
+}
+
+::M3 Q19 SBAR::In an SBAR handover, what does the "A" stand for? {
+~Action #Incorrect.
+=Assessment #Correct.
+~Address #Incorrect.
+~Alert #Incorrect.
+####SBAR stands for Situation, Background, Assessment, Recommendation or Request.
+}
+
+::M3 Q20 Documentation::Which incident report entry is most appropriate? {
+~"Student was aggressive and abusive." #Incorrect. This uses labels rather than describing behaviour.
+~"Student was clearly drunk and out of control." #Incorrect. This is subjective and judgemental.
+="Student stood up, shouted 'I'll kill him' twice, and threw a plastic chair toward the wall about 2 metres from the counsellor." #Correct.
+~"Student had a psychotic episode." #Incorrect. This is a label, not an observation.
+####Good documentation describes observable behaviour and quotes threats rather than using labels.
+}

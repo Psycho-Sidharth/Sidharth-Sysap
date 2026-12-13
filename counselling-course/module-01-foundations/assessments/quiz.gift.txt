@@ -1,0 +1,146 @@
+// Module 1 - Foundations of University Counselling Practice
+// Knowledge quiz - 20 MCQs - Moodle GIFT format
+// Import via Question bank > Import > GIFT format
+// Special characters (colon, tilde, equals, hash, braces) are escaped with a backslash where they appear in text.
+
+$CATEGORY: $course$/Module 1 Foundations/Knowledge quiz
+
+::M1 Q01 Third-party enquiry::A faculty member phones to ask whether a student is attending counselling. The student has not signed a release. The most appropriate response is to {
+=neither confirm nor deny, listen to the concern, and advise on how to support or refer the student#Correct. Confidentiality covers even the fact of attendance, and listening to third parties is not disclosure.
+~confirm attendance but share no details#Incorrect. Confirming attendance is itself a disclosure.
+~ask the student's permission later and then call back with full details#Incorrect. Consent must come first, and only the minimum necessary would be shared.
+~refer the faculty member to the student's parents#Incorrect. This does not address the concern and risks a further breach.
+}
+
+::M1 Q02 Working alliance::According to Bordin (1979), the three components of the working alliance are {
+=goals, tasks, bond#Correct. Bordin defined the alliance as agreement on goals and tasks plus an emotional bond.
+~empathy, congruence, positive regard#Incorrect. These are Rogers' facilitative conditions.
+~attending, listening, responding#Incorrect. These are micro-skills, not alliance components.
+~assessment, intervention, evaluation#Incorrect. These are phases of care.
+}
+
+::M1 Q03 Reflection of feeling::Which of these is a reflection of feeling? {
+=“It sounds like you're feeling hurt and left out.”#Correct. It names the student's emotion.
+~“Why didn't you tell your roommate?”#Incorrect. This is a "why" question that may sound accusatory.
+~“You have three exams next week.”#Incorrect. This is a paraphrase of content.
+~“You should try a study timetable.”#Incorrect. This is advice.
+}
+
+::M1 Q04 Tarasoff::The Tarasoff case (1976) is most associated with {
+=a clinician's duty to take reasonable steps to protect identifiable third parties from serious threatened violence#Correct. Tarasoff established duty-to-protect principles in California.
+~students' rights to access their academic records#Incorrect. That relates to education records law such as FERPA.
+~mandatory reporting of academic misconduct#Incorrect.
+~the prohibition of sexual relationships with clients#Incorrect. That arises from ethics codes.
+}
+
+::M1 Q05 Cultural humility::Which statement best reflects cultural humility? {
+=A curious, other-oriented stance with ongoing self-reflection and openness to correction#Correct. This is Hook et al. (2013).
+~Learning a list of characteristics of each cultural group#Incorrect. This risks stereotyping.
+~Treating all clients identically regardless of background#Incorrect. This ignores meaningful difference.
+~Matching every client with a counsellor of the same background#Incorrect. This is neither feasible nor sufficient.
+}
+
+::M1 Q06 SOAP note::In a SOAP note, a student's PHQ-9 score and the counsellor's observation of tearfulness belong under {
+=Objective#Correct. Measured scores and observations are objective data.
+~Subjective#Incorrect. Subjective is the student's own report.
+~Assessment#Incorrect. Assessment is the clinical impression.
+~Plan#Incorrect. Plan is next steps.
+}
+
+::M1 Q07 Warm referral::A key feature of a warm referral is that {
+=with consent, the counsellor actively connects the student to the receiving service and follows up#Correct. Active, consented connection improves follow-through.
+~the student is given a printed list of external therapists#Incorrect. This is a cold referral.
+~only students in crisis are referred#Incorrect. Warm referral can be used for anyone, and is essential at higher risk.
+~the student's full file is sent to the receiving service#Incorrect. Share only the minimum necessary, with consent.
+}
+
+::M1 Q08 Dual relationship::A counsellor who also teaches is asked to counsel a student currently enrolled in their graded course. The best initial course of action is to {
+=recognise the multiple relationship and, where possible, transfer or refer; if that is unavoidable, use safeguards, consult and document#Correct. Evaluative dual roles need careful management.
+~proceed, since both roles are within the university#Incorrect. This ignores the risk to objectivity.
+~proceed and give the student extra marks to build rapport#Incorrect. This is clearly unethical.
+~refuse all contact with the student permanently#Incorrect. This is unnecessarily rigid and may deny care.
+}
+
+::M1 Q09 Burnout::In ICD-11, burnout is described as {
+=an occupational phenomenon characterised by exhaustion, mental distance or cynicism about the job, and reduced professional efficacy#Correct. This is ICD-11 code QD85.
+~intrusive memories of a client's trauma#Incorrect. This describes secondary traumatic stress.
+~a mood disorder caused by work#Incorrect. ICD-11 does not classify burnout as a medical condition.
+~excessive empathy for clients#Incorrect.
+}
+
+::M1 Q10 Neuro-affirming practice::An autistic student avoids eye contact during sessions. The most appropriate response is to {
+=accept it as a natural communication difference and ask what helps them feel comfortable#Correct. Neuro-affirming practice does not demand eye contact.
+~encourage eye contact as a social-skills goal#Incorrect. This imposes neurotypical norms.
+~interpret it as low engagement and revise the treatment plan#Incorrect. This is a misinterpretation.
+~refer immediately for diagnostic reassessment#Incorrect. There is no indication for this.
+}
+
+::M1 Q11 Cell functions::Which of these is NOT a core function of a university counselling cell? {
+=Adjudicating disciplinary cases involving clients#Correct. This conflicts with the counselling role and undermines trust.
+~Prevention and outreach#Incorrect. This is a core function.
+~Consultation with faculty and staff#Incorrect. This is a core function.
+~Institutional advocacy using de-identified data#Incorrect. This is a core function.
+}
+
+::M1 Q12 Emerging adulthood::Which of these is NOT one of Arnett's five features of emerging adulthood? {
+=Stable, settled career commitment#Correct. Arnett lists identity exploration, instability, self-focus, feeling in-between and possibilities.
+~Identity exploration#Incorrect. This is one of the five features.
+~Instability#Incorrect. This is one of the five features.
+~A sense of possibilities#Incorrect. This is one of the five features.
+}
+
+::M1 Q13 Transitions::In Schlossberg's transition model, the "4 S's" are {
+=Situation, Self, Support, Strategies#Correct.
+~Stress, Sleep, Study, Socialising#Incorrect.
+~Safety, Stability, Skills, Success#Incorrect.
+~Symptoms, Severity, Supports, Solutions#Incorrect.
+}
+
+::M1 Q14 Informed consent::For informed consent to be valid, it must be {
+=informed, voluntary, and given by a person with capacity#Correct. Consent is also a process that is revisited over time.
+~signed by a parent#Incorrect. Adult students consent for themselves.
+~obtained only once, at intake#Incorrect. Consent should be revisited when circumstances change.
+~witnessed by a second counsellor#Incorrect. This is not a requirement.
+}
+
+::M1 Q15 Asking about suicide::What does research show about asking students directly about suicidal thoughts? {
+=It has not been found to increase suicidal ideation and is recommended practice#Correct. See, for example, Dazzi et al. (2014).
+~It increases suicidal ideation and should be avoided#Incorrect. This is a common myth.
+~It should only be done by psychiatrists#Incorrect. All counsellors should screen for risk.
+~It is appropriate only if the student raises the topic first#Incorrect. Ask routinely.
+}
+
+::M1 Q16 GDPR::Under the EU GDPR, health data such as counselling records are {
+=a "special category" of personal data that needs a lawful basis plus an additional condition (Article 9)#Correct.
+~exempt from data protection#Incorrect.
+~treated the same as a student's name and email#Incorrect. Health data receives extra protection.
+~freely shareable within the university#Incorrect.
+}
+
+::M1 Q17 Subpoena::A counsellor receives a subpoena for a client's records. The best first step is to {
+=seek legal advice, assert any applicable privilege, and disclose only what is legally required#Correct.
+~ignore it, because counselling is confidential#Incorrect. Ignoring legal process carries serious consequences.
+~send the full file immediately#Incorrect. Automatic compliance may over-disclose.
+~destroy the records#Incorrect. This is unlawful and unethical.
+}
+
+::M1 Q18 Child protection::A 17-year-old student (a minor under local law) discloses that an uncle is sexually abusing her 10-year-old cousin. The counsellor should {
+=recognise that child-protection reporting duties are likely to apply, consult the supervisor, and follow local law and policy#Correct. For example, India's POCSO Act 2012 mandates reporting.
+~keep it confidential because the student asked#Incorrect. Child protection is a limit of confidentiality.
+~confront the uncle directly#Incorrect. This is unsafe and outside the counsellor's role.
+~ask the student to investigate further and report back#Incorrect. This places the student at risk.
+}
+
+::M1 Q19 Affirmative practice::A student asks for help to "stop being gay". The most appropriate response is to {
+=explore the student's distress, its sources (e.g., family or religious conflict, minority stress) and their goals, using an affirmative approach that does not try to change orientation#Correct.
+~provide techniques to change sexual orientation#Incorrect. Conversion practices are harmful.
+~refer the student to a conversion therapy programme#Incorrect. Conversion practices are rejected by major professional bodies.
+~tell the student this is not an appropriate topic for counselling#Incorrect. This is dismissive.
+}
+
+::M1 Q20 Boundaries::A client gives the counsellor a small handmade card at their final session. The counsellor discusses its meaning, accepts it in line with policy, and notes it in the record. This is best described as {
+=a boundary crossing that may be acceptable#Correct. It is discussed, documented and non-exploitative (Gutheil and Gabbard, 1993).
+~a boundary violation#Incorrect. A violation is harmful or exploitative.
+~a dual relationship requiring referral#Incorrect.
+~an ethical breach requiring a report#Incorrect.
+}

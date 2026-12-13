@@ -1,0 +1,165 @@
+// Module 2 - Basics of Clinical Assessment and Diagnosis
+// Knowledge quiz - 20 multiple-choice questions
+// Moodle GIFT import format. Special characters ~ = # { } : are escaped with a backslash.
+
+$CATEGORY: $course$/Module 2 Assessment and Diagnosis/Knowledge Quiz
+
+// Q1
+::Q1 PHQ-9 item 9::A student scores 6 on the PHQ-9, with item 9 (thoughts of being better off dead or of self-harm) scored 1. What is the most appropriate next step? {
+~Reassure the student, as the total is in the mild range #Incorrect. Item 9 must be followed up regardless of the total score.
+~Repeat the PHQ-9 in two weeks #Incorrect. Waiting could miss current risk.
+=Conduct a structured suicide risk assessment in the same session #Correct. Any positive response to item 9 requires a same-session risk assessment (Module 5).
+~Refer for antidepressant medication #Incorrect. The immediate priority is risk assessment.
+}
+
+// Q2
+::Q2 SCOFF cut-off::What is the standard threshold for a positive SCOFF screen? {
+~1 or more "yes" answers #Incorrect.
+=2 or more "yes" answers #Correct. Two or more indicates a likely case of anorexia or bulimia nervosa (Morgan et al., 1999).
+~3 or more "yes" answers #Incorrect.
+~4 or more "yes" answers #Incorrect.
+}
+
+// Q3
+::Q3 Mood vs affect::In the Mental Status Examination, the entry 'Student reports feeling "flat and numb"' belongs under which domain? {
+~Affect #Incorrect. Affect is the clinician's observation.
+=Mood #Correct. Mood is the student's subjective report, recorded in their own words.
+~Thought content #Incorrect.
+~Insight #Incorrect.
+}
+
+// Q4
+::Q4 Organic clues::Which feature most strongly suggests a medical (organic) rather than primary psychiatric cause of new psychotic symptoms? {
+~Auditory hallucinations commenting on the person #Incorrect. These are typical of primary psychosis.
+~Persecutory beliefs #Incorrect.
+=Fluctuating disorientation with visual hallucinations #Correct. These suggest delirium or another medical cause needing urgent medical assessment.
+~Social withdrawal over several months #Incorrect. This is typical of a psychotic prodrome.
+}
+
+// Q5
+::Q5 MDQ criteria::What does a positive Mood Disorder Questionnaire (MDQ) screen require? {
+~5 or more "yes" items only #Incorrect.
+=7 or more "yes" items, several occurring in the same period, and moderate or serious problems #Correct. All three criteria are required (Hirschfeld et al., 2000).
+~7 or more "yes" items only #Incorrect. Co-occurrence and level of problem are also required.
+~A family history of bipolar disorder #Incorrect. Family history is a risk factor, not an MDQ criterion.
+}
+
+// Q6
+::Q6 AUDIT zones::On the AUDIT, a total score of 17 falls in which WHO risk zone? {
+~Low risk #Incorrect. Low risk is 0-7.
+~Hazardous #Incorrect. Hazardous is 8-15.
+=Harmful #Correct. Harmful is 16-19.
+~Possible dependence #Incorrect. Possible dependence is 20-40.
+}
+
+// Q7
+::Q7 5 Ps::In a 5 Ps formulation, a student's avoidance of lectures, which increases her fear of falling behind, is best classified as which factor? {
+~Predisposing #Incorrect.
+~Precipitating #Incorrect.
+=Perpetuating #Correct. Avoidance maintains the problem and is a key intervention target.
+~Protective #Incorrect.
+}
+
+// Q8
+::Q8 ICD-11::Which statement about ICD-11 is correct? {
+~It has no category for complex PTSD #Incorrect. Complex PTSD is 6B41.
+=It describes personality disorder by severity, with optional trait domain qualifiers #Correct.
+~It is published by the American Psychiatric Association #Incorrect. ICD-11 is published by WHO.
+~It requires exact symptom counts for all diagnoses #Incorrect. ICD-11 uses essential features and clinical judgement.
+}
+
+// Q9
+::Q9 ASRS::When is ASRS v1.1 Part A considered consistent with adult ADHD? {
+~When the total score exceeds 24 #Incorrect.
+=When 4 or more of the 6 responses fall in the shaded boxes #Correct. Further evaluation is then warranted.
+~When any item is rated "very often" #Incorrect.
+~When all six items are shaded #Incorrect.
+}
+
+// Q10
+::Q10 PCL-5::How should a PCL-5 score of 40 be interpreted in a student who reports no event meeting the traumatic-exposure criterion? {
+~Probable PTSD #Incorrect. PTSD requires a qualifying traumatic event.
+~Complex PTSD #Incorrect.
+=Significant distress, but not interpretable as PTSD; explore other causes #Correct.
+~Subthreshold PTSD #Incorrect.
+}
+
+// Q11
+::Q11 GAD-7 bands::A GAD-7 score of 12 falls in which severity band? {
+~Minimal #Incorrect. Minimal is 0-4.
+~Mild #Incorrect. Mild is 5-9.
+=Moderate #Correct. Moderate is 10-14.
+~Severe #Incorrect. Severe is 15-21.
+}
+
+// Q12
+::Q12 PSS-10::On the PSS-10, which items are reverse-scored? {
+~1, 2, 3 and 6 #Incorrect.
+=4, 5, 7 and 8 #Correct. These positively worded items are reverse-scored (Cohen et al., 1983).
+~2, 4, 6 and 8 #Incorrect.
+~None; all items are scored in the same direction #Incorrect.
+}
+
+// Q13
+::Q13 ASSIST::On the WHO ASSIST, what does a Specific Substance Involvement Score of 5 for cannabis indicate? {
+~Low risk #Incorrect. Low risk for substances other than alcohol is 0-3.
+=Moderate risk #Correct. Moderate risk is 4-26 for substances other than alcohol.
+~High risk #Incorrect. High risk is 27 or more.
+~Dependence #Incorrect. The ASSIST indicates risk levels, not diagnoses.
+}
+
+// Q14
+::Q14 AUDIT-C::What is a commonly used threshold for a positive AUDIT-C screen in women? {
+~2 or more #Incorrect.
+=3 or more #Correct. 3 or more for women and 4 or more for men are commonly used.
+~5 or more #Incorrect.
+~8 or more #Incorrect. 8 is the full AUDIT hazardous threshold.
+}
+
+// Q15
+::Q15 Thyroid::Which combination should prompt a counsellor to recommend medical review for a possible thyroid cause of anxiety? {
+~Worry about exams and difficulty falling asleep #Incorrect.
+=Weight loss despite increased appetite, heat intolerance and tremor #Correct. These are classic hyperthyroid features.
+~Fear of public speaking and blushing #Incorrect. This suggests social anxiety.
+~Intrusive contamination thoughts and handwashing #Incorrect. This suggests OCD.
+}
+
+// Q16
+::Q16 Flight of ideas::Flight of ideas is most characteristic of which condition? {
+~Depression #Incorrect.
+=Mania #Correct.
+~Generalised anxiety disorder #Incorrect.
+~Obsessive-compulsive disorder #Incorrect.
+}
+
+// Q17
+::Q17 Hypomania::According to DSM-5-TR, what is the minimum duration of a hypomanic episode? {
+~1 day #Incorrect.
+=4 consecutive days #Correct. Mania requires at least 7 days or hospitalisation.
+~7 days #Incorrect. This is the duration for mania.
+~2 weeks #Incorrect. This is the duration for a major depressive episode.
+}
+
+// Q18
+::Q18 Screening principles::Which statement about screening tools in a counselling cell is correct? {
+~A score above the cut-off confirms the diagnosis #Incorrect. Screening does not diagnose.
+=A positive screen indicates the need for further clinical assessment #Correct.
+~Cut-offs apply equally across all languages and cultures #Incorrect. Cut-offs may not transfer between populations.
+~Item-level responses are irrelevant if the total is below the cut-off #Incorrect. Items such as PHQ-9 item 9 matter regardless of total.
+}
+
+// Q19
+::Q19 Referral question::Which is the best referral question in a letter to a psychiatrist? {
+~"Please see and advise." #Incorrect. Too vague.
+~"?Bipolar" #Incorrect. Too vague and gives no supporting information.
+="Please assess for possible bipolar II disorder before antidepressant treatment is considered; MDQ positive, mother treated with lithium." #Correct. Specific, states what is wanted, and gives key information.
+~"Student is not coping and needs help." #Incorrect. No specific question.
+}
+
+// Q20
+::Q20 Cultural Formulation Interview::What is the main purpose of the DSM-5-TR Cultural Formulation Interview? {
+~To determine whether the student's culture causes mental illness #Incorrect.
+=To elicit the student's own understanding of the problem, its causes, supports and preferred help #Correct.
+~To replace the clinical interview for international students #Incorrect. It complements the interview and is for all clients.
+~To screen for culture-bound syndromes only #Incorrect.
+}

@@ -1,0 +1,186 @@
+// Module 5 - Suicide Risk Assessment, Prevention and Postvention
+// Knowledge Quiz - 20 MCQs - Moodle GIFT format
+// Import via Question bank > Import > GIFT format. Encoding UTF-8.
+// Special characters (colon, tilde, equals, hash, braces) are escaped with a backslash where they occur in text.
+
+$CATEGORY: $course$/Module 5 Suicide Prevention/Knowledge Quiz
+
+// Q1
+::M5-Q01 Asking about suicide::Which statement about asking students directly about suicide is best supported by evidence? {
+=Asking directly does not increase suicidal ideation and may reduce distress. #Correct. Reviews (e.g., Dazzi et al., 2014) show asking does not induce ideation and may reduce distress.
+~It should be avoided unless the student raises the topic first. #Incorrect. Waiting for students to raise suicide misses many at-risk students.
+~It should only be done by psychiatrists. #Incorrect. All counsellors and trained gatekeepers should ask directly.
+~Indirect questions are more effective because they are less upsetting. #Incorrect. Indirect questions signal discomfort and invite denial.
+####Asking directly is safe and is the standard of care.
+}
+
+// Q2
+::M5-Q02 Interpersonal theory::In Joiner's interpersonal theory of suicide, suicidal desire is proposed to arise from {
+~impulsivity and substance use. #Incorrect. These are not the core constructs of suicidal desire in the IPTS.
+=thwarted belongingness and perceived burdensomeness, with hopelessness about these states. #Correct. Capability is additionally required for lethal action.
+~acquired capability alone. #Incorrect. Capability governs action, not desire.
+~the severity of depressive symptoms. #Incorrect. Depression is a risk factor but not the IPTS mechanism.
+####The IPTS links desire to belongingness and burdensomeness, and action to acquired capability.
+}
+
+// Q3
+::M5-Q03 IMV model::In O'Connor's integrated motivational-volitional (IMV) model, the key proximal driver of suicidal ideation is {
+=entrapment. #Correct. Defeat and humiliation lead to entrapment, which drives ideation.
+~access to means. #Incorrect. Access to means is a volitional moderator (ideation to action).
+~impulsivity. #Incorrect. Impulsivity is a volitional moderator.
+~family history of suicide. #Incorrect. This is a background (pre-motivational) factor.
+####Entrapment is central to the motivational phase of the IMV model.
+}
+
+// Q4
+::M5-Q04 Three-step theory::According to Klonsky and May's three-step theory, suicidal ideation becomes strong when {
+~the person has access to means. #Incorrect. Practical capability relates to step 3 (progression to attempts).
+=psychological pain exceeds connectedness. #Correct. This is step 2 of the 3ST.
+~there is a family history of suicide. #Incorrect. Not a step of the 3ST.
+~the person is intoxicated. #Incorrect. Not a step of the 3ST.
+####The 3ST - pain plus hopelessness produces ideation; pain exceeding connectedness strengthens it; capability enables attempts.
+}
+
+// Q5
+::M5-Q05 ASQ acuity::The ASQ acuity question asks about {
+~lifetime suicide attempts. #Incorrect. That is ASQ item 4.
+=thoughts of killing oneself right now. #Correct. A yes response is an acute positive requiring immediate action.
+~family history of suicide. #Incorrect. The ASQ does not ask this.
+~current alcohol use. #Incorrect. The ASQ does not ask this.
+####The acuity question distinguishes acute from non-acute positive screens.
+}
+
+// Q6
+::M5-Q06 Risk categorisation::Which statement about global risk categorisation (low, medium or high) is most accurate? {
+~It accurately predicts which individuals will die by suicide. #Incorrect. Predictive value is poor.
+=It has poor predictive value, and NICE NG225 advises against using it to predict suicide or to allocate care. #Correct. Use formulation-based assessment instead.
+~A low risk rating removes the need for follow-up. #Incorrect. Many deaths occur among people rated lower risk.
+~It is required by all professional codes of ethics. #Incorrect. No such universal requirement exists.
+####Large et al. (2016) and NICE NG225 (2022) support moving from prediction to formulation.
+}
+
+// Q7
+::M5-Q07 Safety plan step 1::The first step of the Stanley-Brown Safety Planning Intervention is {
+~listing professionals and agencies to contact. #Incorrect. That is step 5.
+=recognising personal warning signs that a crisis may be developing. #Correct. Warning signs tell the person when to use the plan.
+~signing a no-suicide contract. #Incorrect. Contracts are not part of the SPI and lack evidence.
+~removing all medicines from the student's room. #Incorrect. Means safety is step 6 and is collaborative.
+####The six steps - warning signs, internal coping, social distraction, people to ask for help, professionals, making the environment safe.
+}
+
+// Q8
+::M5-Q08 Lethal means counselling::Which statement best describes lethal means counselling? {
+~Discussing which methods are most lethal so students understand the risk. #Incorrect. Method or lethality detail must never be discussed.
+=A collaborative, safety-framed conversation to reduce access to means during crisis periods, often involving a support person. #Correct. It aims to put time and distance between the person and means.
+~It is only relevant in countries with high firearm ownership. #Incorrect. Means safety applies to medicines, places and other means everywhere.
+~It is unnecessary because people simply substitute another method. #Incorrect. Substitution is often incomplete, and means restriction saves lives.
+####Means safety is among the best-supported suicide prevention strategies.
+}
+
+// Q9
+::M5-Q09 Postvention memorials::Which postvention practice is consistent with AFSP/SPRC and HEMHA guidance? {
+~Naming a campus building after the student who died by suicide. #Incorrect. Permanent memorials can glamorise and increase contagion risk.
+~Describing the method in the campus email to dispel rumours. #Incorrect. Method details must never be shared.
+=Treating all student deaths consistently, avoiding permanent or glamorising memorials, and following safe messaging. #Correct. This reduces contagion while honouring the student.
+~Suspending counselling services for a week to respect privacy. #Incorrect. Support should be increased, not suspended.
+####Postvention is prevention - consistency and safe messaging reduce contagion.
+}
+
+// Q10
+::M5-Q10 NSSI response::A student who self-injures says it helps her feel something and denies wanting to die. The best initial response is to {
+~report her to the disciplinary committee. #Incorrect. Punitive responses increase secrecy and risk.
+~conclude that there is no suicide risk and close the case. #Incorrect. NSSI predicts later attempts; assess suicidality separately.
+=respond in a low-key, respectful way, refer for wound care, assess the function of the behaviour, and separately assess suicidal ideation. #Correct. This reflects best-practice NSSI care.
+~require her to sign an agreement to stop self-injuring. #Incorrect. Contracts are ineffective and may suppress disclosure.
+####Respectful curiosity, functional assessment and separate suicide inquiry are key.
+}
+
+// Q11
+::M5-Q11 Risk factor prediction::Franklin et al.'s (2017) meta-analysis of 50 years of research concluded that individual risk factors {
+~predict suicide death with high accuracy. #Incorrect. Prediction was weak.
+=predict suicidal thoughts and behaviours only slightly better than chance. #Correct. Prediction had not improved over time.
+~are irrelevant and should not be assessed. #Incorrect. They remain useful for context and formulation.
+~have become much more predictive since the 1990s. #Incorrect. No improvement was found.
+####Use risk factors for context, not prediction.
+}
+
+// Q12
+::M5-Q12 Risk state::In a formulation-based approach, risk state refers to {
+~the student's risk compared with the general student population. #Incorrect. That is risk status.
+=the student's current risk compared with their own baseline. #Correct. Risk state is dynamic and changes over hours to days.
+~the total number of risk factors present. #Incorrect. Counting factors is not formulation.
+~the legal status of the student. #Incorrect. Unrelated.
+####Pisani et al. (2016) - risk status, risk state, available resources, foreseeable changes.
+}
+
+// Q13
+::M5-Q13 C-SSRS triage::On the C-SSRS screener, a student endorses thoughts of suicide with a worked-out plan and intent to act. Under typical triage, the appropriate response is to {
+~book a routine appointment next week. #Incorrect. This is a high-acuity response pattern.
+~give a helpline number and end the session. #Incorrect. The student must not be left without immediate safety measures.
+=take immediate safety measures, not leave the student alone, and arrange same-day psychiatric or emergency evaluation per protocol. #Correct. Intent with a plan indicates high acuity.
+~ask the student to promise not to act until the next session. #Incorrect. No-suicide promises lack evidence.
+####Follow your institution's triage protocol; intent and plan require immediate action.
+}
+
+// Q14
+::M5-Q14 Warm handover::Which of the following is an essential element of a warm handover for same-day psychiatric referral? {
+~Giving the student a printed referral slip to take on their own. #Incorrect. Referral slips alone often fail.
+=Calling the receiving clinician, arranging an escort, and confirming the student arrived. #Correct. Direct communication and confirmation close the loop.
+~Emailing the student's parents. #Incorrect. Not an element of a handover, and may breach confidentiality.
+~Asking the student to self-refer online. #Incorrect. Not appropriate in a same-day crisis referral.
+####A referral slip is not a referral.
+}
+
+// Q15
+::M5-Q15 Caring contacts::Motto and Bostrom's (2001) study of caring letters found that {
+~letters increased suicide risk by reminding people of their crisis. #Incorrect. No such effect was found.
+=people who received periodic brief, caring letters after hospitalisation had a lower suicide rate in the following years. #Correct. Caring contacts are low-cost and evidence-informed.
+~letters were effective only if the recipient replied. #Incorrect. No reply was required.
+~letters had no measurable effect. #Incorrect. A lower suicide rate was observed in the early years.
+####Caring contacts should be brief, warm and non-demanding.
+}
+
+// Q16
+::M5-Q16 Minimum necessary disclosure::A student at risk consents to the warden being informed so they can check on her. Which message best reflects minimum necessary disclosure? {
+~A summary of her trauma history and diagnosis. #Incorrect. Excessive disclosure.
+=Please check in with her this evening and tomorrow morning, and call the on-call number if you are worried. #Correct. It shares only what the warden needs in order to act.
+~A copy of her full counselling notes. #Incorrect. Excessive disclosure.
+~Her C-SSRS scores and medication list. #Incorrect. Not needed by the warden.
+####Share only what the recipient needs to act on safety.
+}
+
+// Q17
+::M5-Q17 Family contact and safety::A gay student who is not out to his family has passive suicidal ideation and asks that his family never be contacted. The best initial approach is to {
+~tell him that the family will always be informed in any risk situation. #Incorrect. Inaccurate, and it may destroy the alliance.
+=agree in advance an alternative emergency contact (e.g., a trusted friend), and explain that only imminent danger would justify family contact, with no disclosure of his sexuality. #Correct. This balances safety, honesty and his protection from harm.
+~call his parents immediately to arrange support. #Incorrect. Potentially harmful and not justified.
+~discharge him because he will not agree to family contact. #Incorrect. This abandons care.
+####Assess family safety before contact and plan alternatives.
+}
+
+// Q18
+::M5-Q18 Safe messaging::Which statement is consistent with safe messaging guidelines? {
+~Use dramatic headlines to raise awareness. #Incorrect. Sensationalism increases contagion risk.
+~Explain that the death was caused by exam results. #Incorrect. Avoid single-cause explanations.
+=Include help-seeking resources and emphasise that help is available and that recovery is possible. #Correct. This is protective messaging.
+~Share photos of the memorial site widely. #Incorrect. Images can glamorise and increase identification.
+####See reportingonsuicide.org and WHO media guidance.
+}
+
+// Q19
+::M5-Q19 Return to campus::Regarding return to campus after a suicide attempt, best practice is to {
+~require mandatory withdrawal for at least one academic year. #Incorrect. Blanket policies deter help-seeking and may be discriminatory.
+=use individualised, collaborative planning with academic, treatment and safety components, avoiding blanket mandatory withdrawal. #Correct. Return should be supportive and individualised.
+~let the student return without any planning so as not to stigmatise them. #Incorrect. Return is a high-risk transition that needs planning.
+~require the family to sign a liability waiver. #Incorrect. Not appropriate practice.
+####Use a written, collaborative return-to-campus plan.
+}
+
+// Q20
+::M5-Q20 Standard of care::The professional standard generally expected of clinicians in suicide care is best described as {
+~accurately predicting which clients will die by suicide. #Incorrect. Suicide cannot be reliably predicted.
+=reasonable care - appropriate inquiry, formulation, a plan, implementation, follow-up, consultation and documentation. #Correct. The process and its documentation show reasonable care.
+~admitting every client who reports suicidal ideation. #Incorrect. Restrictive care should follow formulation.
+~obtaining a written no-suicide contract from every client. #Incorrect. Contracts lack evidence.
+####Reasonable care, not prediction, is the standard.
+}

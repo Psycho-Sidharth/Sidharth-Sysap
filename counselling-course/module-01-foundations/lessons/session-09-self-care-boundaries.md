@@ -101,7 +101,23 @@ A "slippery slope" of small crossings can lead to violations. Supervision helps 
 
 **Debriefing after critical incidents.** Offer structured, voluntary support after events such as a student death. Avoid mandatory single-session "psychological debriefing" that pushes people to relive details, which evidence suggests may not help and may harm. Focus on practical support, social connection, monitoring, and referral for those who are struggling (see Module 5 on postvention).
 
-### 7. Sustaining meaning
+### 7. Using supervision and noticing countertransference
+
+**Countertransference** is the counsellor's emotional reactions to a client, shaped by the counsellor's own history, identities and current life. It is inevitable, and it is useful information when it is noticed and reflected on. It becomes risky when it acts unnoticed. Examples in university work:
+- **Over-identification** with a first-generation student because the counsellor was one, leading to advice-giving or rescuing.
+- **Irritation** with a student perceived as "privileged" or "entitled".
+- **Parental feelings** towards young clients that lead to over-protection.
+- **Avoidance** of a topic, such as sexuality, religion or trauma, that touches the counsellor's own experience.
+
+**Questions to bring to supervision:**
+- Which students do I look forward to seeing, and which do I dread? What might that say about me?
+- Where am I working harder than the student?
+- Have any of my boundaries drifted recently?
+- What has stayed with me after work this week?
+
+**Making supervision work.** Prepare an agenda. Bring cases where you feel stuck or unusually affected, not only the "interesting" ones. Ask for feedback on recordings. Treat supervision as protected time. In small cells without an internal supervisor, arrange external or peer supervision, and treat it as a service requirement, not a luxury.
+
+### 8. Sustaining meaning
 
 Skovholt and Trotter-Mathison emphasise maintaining a "professional self" that is nourished as well as depleted. Ways to do that:
 - notice small successes

@@ -122,7 +122,20 @@ Without this agreement, the counsellor risks becoming an agent of discipline, an
 - Clinical supervision arrangements for all staff.
 - Data collection for service evaluation, de-identified.
 
-### 7. Clinical example
+### 7. Measuring what the cell does
+
+A cell that cannot describe its work struggles to secure resources. Routine, **de-identified** service data supports both quality and advocacy. Useful data to collect:
+- the number of students seen, and the proportion of the student population this represents
+- waiting times from first contact to triage and to intake
+- presenting concerns, by broad category
+- the step of care delivered, and referrals made
+- outcomes on brief measures, where the service uses them (Module 2)
+- student satisfaction and feedback
+- outreach reach (workshops delivered, attendance)
+
+Report this data in aggregate only, and suppress small numbers that could identify individuals. For example, do not report "one international PhD student from country X presented with…". Data-protection law applies to service data too (Session 4).
+
+### 8. Clinical example
 
 A professor emails: "One of my students seems depressed. Please call him in." The counsellor:
 1. thanks the professor

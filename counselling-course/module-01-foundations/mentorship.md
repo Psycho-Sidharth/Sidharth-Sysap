@@ -1,6 +1,6 @@
 # Module 1: Mentorship Component (5 hours)
 
-[Back to module syllabus](../README.md)
+[Back to module syllabus](README.md)
 
 The mentorship component turns classroom learning into supervised practice. It takes place over the **4–8 weeks after Session 9**, while the participant begins seeing students under supervision in the counselling cell.
 

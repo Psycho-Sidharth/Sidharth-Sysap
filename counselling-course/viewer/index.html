@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University counselling course</title>
+<meta name="claude:search" content="A course viewer for a 150-hour training programme for mental health professionals in a university counselling cell: six modules on foundations, assessment and diagnosis, de-escalation and crisis, depression and anxiety, suicide prevention and interpersonal relationship issues, plus 30 hours of mentorship. Browse lessons, case studies, role-plays, quizzes, assignments, handouts and references by module, or search the whole course. It reads like an LMS course page with a module sidebar and lesson text.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1a22);--ink:light-dark(#122027,#e6eef2);--mute:light-dark(#4d5f68,#9fb3bd);
+--deep:light-dark(#0b4f6c,#0d3a50);--pale:light-dark(#e8f3f8,#12293a);--line:light-dark(#d3e3ea,#223f52);
+--acc:light-dark(#e2553a,#ff7a5c);--teach:light-dark(#0b4f6c,#5fb4d8);--card:light-dark(#ffffff,#0f2230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teach)}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px max(16px,3vw)}
+header a.brand{color:#fff;text-decoration:none;font-weight:800;font-size:18px;flex:1 1 auto}
+#q{width:min(360px,100%);min-height:44px;font-size:16px;border:0;border-radius:8px;padding:0 14px;background:#fff;color:#122027}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(16px,4vw)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--deep);color:#fff}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:800;max-width:18ch}
+.hero p{margin:0;max-width:62ch;color:#d6e9f2;font-size:17px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.big{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px}
+.big b{display:block;font-size:40px;line-height:1;font-weight:800}
+.big b.a{color:#ffb4a3}.big span{font-size:14px;color:#cfe3ec}
+.chart{background:rgba(255,255,255,.07);border-radius:14px;padding:18px}
+.chart h2{margin:0 0 12px;font-size:17px;font-weight:600}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin-bottom:12px;text-decoration:none;color:#fff;border-radius:8px;padding:4px 6px}
+.row:hover{background:rgba(255,255,255,.08)}
+.row .lab{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.row .lab em{font-style:normal;color:#cfe3ec;white-space:nowrap}
+.bar{display:flex;height:16px;border-radius:4px;overflow:hidden}
+.bar i{display:block;background:#7cc6e6}.bar i+i{background:#ff8f75}
+.key{font-size:13px;color:#cfe3ec;margin:6px 0 0}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;background:#7cc6e6;vertical-align:-1px;margin-right:6px}.key i.m{background:#ff8f75;margin-left:14px}
+h2.sec{font-size:clamp(24px,3vw,32px);margin:0 0 18px;line-height:1.1}
+.docs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.docs a{background:var(--pale);color:var(--ink);text-decoration:none;padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.docs a:hover{background:var(--line)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.mod{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--ink)}
+.mod:hover{border-color:var(--teach)}
+.mod .n{color:var(--acc);font-weight:800}
+.mod h3{margin:4px 0 8px;font-size:20px;line-height:1.2}
+.mod p{margin:0;color:var(--mute);font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px}
+.stats b{font-weight:800}
+.note{background:var(--pale);border-radius:12px;padding:16px 20px;color:var(--ink);font-size:15px;max-width:80ch}
+.layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(20px,3vw,48px);max-width:1240px;margin:0 auto;padding:24px max(16px,3vw) 64px}
+nav.side{position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;padding-right:6px}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}nav.side{position:static;max-height:none}}
+nav.side details{border-bottom:1px solid var(--line)}
+nav.side summary{cursor:pointer;font-weight:800;padding:10px 0;min-height:44px;display:flex;align-items:center}
+nav.side h4{margin:12px 0 4px;font-size:13px;color:var(--mute);font-weight:600}
+nav.side a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35}
+nav.side a:hover{background:var(--pale)}
+nav.side a.on{background:var(--deep);color:#fff}
+.mtabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:8px}
+.mtabs a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;background:var(--pale);color:var(--ink);text-decoration:none;font-weight:800}
+.mtabs a.on{background:var(--acc);color:#fff}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:6px}
+.crumb a{color:var(--mute)}
+article{max-width:78ch}
+article h1{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 16px}
+article h2{font-size:24px;line-height:1.2;margin:36px 0 10px}
+article h3{font-size:19px;margin:26px 0 8px}
+article h4{font-size:17px;margin:20px 0 6px}
+article blockquote{margin:16px 0;padding:12px 18px;background:var(--pale);border-radius:10px}
+article blockquote p{margin:6px 0}
+article .scroll{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:10px}
+article table{border-collapse:collapse;width:100%;font-size:15px}
+article th,article td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--line)}
+article th{background:var(--pale);font-weight:600}
+article pre{background:var(--pale);padding:14px;border-radius:10px;overflow-x:auto;font-size:14px;line-height:1.45}
+article code{font-size:.92em;overflow-wrap:anywhere}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article li{margin:3px 0}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
+.pn a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;min-height:44px}
+.pn a span{font-size:13px;color:var(--mute)}
+.pn a.nx{margin-left:auto;text-align:right}
+.tools{display:flex;gap:8px;margin-bottom:12px}
+.tools button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.res a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.res b{color:var(--teach)}
+.res small{display:block;color:var(--mute);font-size:14px}
+.res mark{background:#ffd6cc;color:#122027;border-radius:3px}
+#load{padding:40px max(16px,4vw);color:var(--mute)}
+footer{padding:28px max(16px,4vw);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media print{header,nav.side,.pn,.tools{display:none}.layout{display:block}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#">Certificate in University Counselling Practice</a>
+  <input id="q" type="search" placeholder="Search all lessons and materials" aria-label="Search the course" autocomplete="off">
+</header>
+<main id="app"><p id="load">Loading course material…</p></main>
+<footer>Training material for qualified practitioners. It does not replace licensure, local law, institutional policy or clinical supervision; localise legal content, helplines and referral pathways before use.</footer>
+<script src="marked.umd.js"></script>
+<script>
+{
+const app = document.getElementById('app');
+const q = document.getElementById('q');
+let data = null, byId = {}, byPath = {};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug = s => s.toLowerCase().replace(/<[^>]+>/g,'').replace(/[^\w\s-]/g,'').trim().replace(/\s+/g,'-');
+const short = t => t.replace(/ & /g,' & ');
+
+function home() {
+  const mods = data.modules;
+  const max = Math.max(...mods.map(m => m.hours + 5));
+  const count = (n, g) => data.pages.filter(p => p.mod === n && p.group === g).length;
+  const docs = data.pages.filter(p => p.mod === 0);
+  const total = mods.reduce((a, m) => a + m.hours, 0);
+  app.innerHTML = `
+  <section class="band hero"><div class="wrap grid">
+    <div>
+      <h1>Train counsellors for the realities of campus mental health</h1>
+      <p>Six modules take mental health professionals from ethics and assessment through crisis de-escalation, depression and anxiety, suicide prevention and relationship issues, with supervised mentorship running alongside every module.</p>
+      <div class="big"><div><b>${total}</b><span>instructional hours</span></div><div><b class="a">${mods.length * 5}</b><span>mentorship hours</span></div><div><b>${data.pages.filter(p=>p.group==='Lessons').length}</b><span>lesson pages</span></div></div>
+    </div>
+    <div class="chart"><h2>Hours by module</h2>
+      ${mods.map(m => `<a class="row" href="#m${m.n}"><span class="lab"><span>M${m.n} · ${esc(m.title)}</span><em>${m.hours} h + 5 h</em></span>
+        <span class="bar" style="width:${(m.hours + 5) / max * 100}%"><i style="width:${m.hours/(m.hours+5)*100}%"></i><i style="flex:1"></i></span></a>`).join('')}
+      <p class="key"><i></i>Instruction<i class="m"></i>Mentorship</p>
+    </div>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <h2 class="sec">Course documents</h2>
+    <div class="docs">${docs.map(p => `<a href="#${p.id}">${esc(p.title)}</a>`).join('')}</div>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2 class="sec">Modules</h2>
+    <div class="mods">${mods.map(m => {
+      const readme = byId['m' + m.n].md;
+      const ov = (readme.split(/\n## /).find(s => /^(Module )?(overview|description)/i.test(s)) || '').split('\n').slice(1).join(' ').replace(/[*_>#`]/g,'').trim();
+      return `<a class="mod" href="#m${m.n}"><span class="n">Module ${m.n}</span><h3>${esc(m.title)}</h3>
+        <p>${esc(ov.slice(0, 210))}${ov.length > 210 ? '…' : ''}</p>
+        <div class="stats"><span><b>${m.hours} h</b> + 5 h mentorship</span><span><b>${count(m.n,'Lessons')}</b> lessons</span><span><b>${count(m.n,'Handouts')}</b> handouts</span></div></a>`;
+    }).join('')}</div>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap"><div class="note">Assessment in every module: a 20-question quiz (30%), a written assignment (30%) and a practical OSCE (40%), with a 70% pass mark. The certificate also needs 30 signed-off mentorship hours and a passed capstone.</div></div></section>`;
+  document.title = 'University counselling course';
+  window.scrollTo(0, 0);
+}
+
+function nav(cur) {
+  const n = cur.mod;
+  const tabs = `<div class="mtabs"><a href="#syllabus" class="${n===0?'on':''}" title="Course documents">All</a>${data.modules.map(m => `<a href="#m${m.n}" class="${m.n===n?'on':''}" title="${esc(m.title)}">M${m.n}</a>`).join('')}</div>`;
+  const list = data.pages.filter(p => p.mod === n);
+  const groups = [...new Set(list.map(p => p.group))];
+  const head = n ? `Module ${n}: ${data.modules[n-1].title}` : 'Course documents';
+  const body = groups.map(g => `<h4>${esc(g)}</h4>` + list.filter(p => p.group === g).map(p => `<a href="#${p.id}" class="${p.id===cur.id?'on':''}">${esc(p.title)}</a>`).join('')).join('');
+  return `<nav class="side" aria-label="Module contents">${tabs}<details open id="navd"><summary>${esc(head)}</summary>${body}</details></nav>`;
+}
+
+function page(p, anchor) {
+  const list = data.pages.filter(x => x.mod === p.mod);
+  const i = list.indexOf(p), prev = list[i - 1], next = list[i + 1];
+  const mt = p.mod ? `<a href="#m${p.mod}">Module ${p.mod}</a> · ${esc(p.group)}` : 'Course documents';
+  app.innerHTML = `<div class="layout">${nav(p)}<div>
+    <div class="crumb"><a href="#">Course home</a> · ${mt}</div>
+    <div class="tools"><button id="cp" type="button">Copy Markdown</button></div>
+    <article id="art"></article>
+    <div class="pn">${prev ? `<a href="#${prev.id}"><span>Previous</span>${esc(prev.title)}</a>` : ''}${next ? `<a class="nx" href="#${next.id}"><span>Next</span>${esc(next.title)}</a>` : ''}</div>
+  </div></div>`;
+  const art = document.getElementById('art');
+  art.innerHTML = window.marked ? marked.parse(p.md) : `<pre>${esc(p.md)}</pre>`;
+  art.querySelectorAll('table').forEach(t => { const w = document.createElement('div'); w.className = 'scroll'; t.before(w); w.append(t); });
+  art.querySelectorAll('h1,h2,h3,h4').forEach(h => { if (!h.id) h.id = slug(h.textContent); });
+  art.dataset.path = p.path;
+  document.getElementById('cp').onclick = async e => {
+    try { await navigator.clipboard.writeText(p.md); e.target.textContent = 'Copied'; }
+    catch { e.target.textContent = 'Copy not allowed here'; }
+  };
+  if (window.innerWidth <= 900) document.getElementById('navd').open = false;
+  document.title = p.title;
+  const t = anchor && document.getElementById(anchor);
+  t ? t.scrollIntoView() : window.scrollTo(0, 0);
+}
+
+function search(term) {
+  const s = term.toLowerCase();
+  const hits = [];
+  for (const p of data.pages) {
+    const i = p.md.toLowerCase().indexOf(s), ti = p.title.toLowerCase().includes(s);
+    if (i < 0 && !ti) continue;
+    const from = Math.max(0, i - 70), snip = i < 0 ? '' : p.md.slice(from, i + s.length + 90).replace(/[#*_>|`]/g, ' ');
+    hits.push({p, ti, snip});
+  }
+  hits.sort((a, b) => b.ti - a.ti);
+  const mark = t => esc(t).replace(new RegExp(esc(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig'), m => `<mark>${m}</mark>`);
+  app.innerHTML = `<div class="layout" style="grid-template-columns:minmax(0,1fr)"><div><article><h1>Search: ${esc(term)}</h1>
+    <p>${hits.length} page${hits.length === 1 ? '' : 's'} found${hits.length > 60 ? ', showing the first 60' : ''}.</p>
+    <div class="res">${hits.slice(0, 60).map(h => `<a href="#${h.p.id}"><b>${mark(h.p.title)}</b><small>${h.p.mod ? 'Module ' + h.p.mod + ' · ' + esc(h.p.group) : 'Course documents'}</small>${h.snip ? `<small>…${mark(h.snip)}…</small>` : ''}</a>`).join('')}</div></article></div></div>`;
+}
+
+function route() {
+  if (!data) return;
+  const id = decodeURIComponent(location.hash.slice(1));
+  const p = byId[id];
+  if (p) { page(p); return; }
+  if (id && document.getElementById(id)) return;
+  home();
+}
+
+app.addEventListener('click', e => {
+  const a = e.target.closest('article a[href]');
+  if (!a) return;
+  const href = a.getAttribute('href');
+  if (/^[a-z]+:/i.test(href)) return;
+  const art = document.getElementById('art');
+  const [file, frag] = href.split('#');
+  if (!file) { if (frag) { e.preventDefault(); const t = document.getElementById(frag); if (t) t.scrollIntoView(); } return; }
+  const base = (art && art.dataset.path || '').split('/').slice(0, -1);
+  for (const part of file.split('/')) { if (part === '..') base.pop(); else if (part !== '.') base.push(part); }
+  let target = byPath[base.join('/')] || byPath[base.join('/') + '/README.md'] || byPath[base.join('/').replace(/\/$/, '') + '/README.md'];
+  if (target) { e.preventDefault(); if (location.hash.slice(1) === target.id) page(target, frag); else { location.hash = target.id; if (frag) setTimeout(() => { const t = document.getElementById(frag); if (t) t.scrollIntoView(); }, 0); } }
+});
+
+let timer;
+q.addEventListener('input', () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => { const v = q.value.trim(); if (v.length >= 3) search(v); else if (!v) route(); }, 250);
+});
+window.addEventListener('hashchange', () => { q.value = ''; route(); });
+
+(async () => {
+  try {
+    const r = await fetch('content.json');
+    const total = +r.headers.get('Content-Length') || 0;
+    const reader = r.body.getReader(); const parts = []; let got = 0;
+    for (;;) {
+      const {done, value} = await reader.read();
+      if (done) break;
+      parts.push(value); got += value.length;
+      document.getElementById('load').textContent = `Loading course material… ${(got / 1048576).toFixed(1)} MB${total ? ' of ' + (total / 1048576).toFixed(1) + ' MB' : ''}`;
+    }
+    const buf = new Uint8Array(got); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+    data = JSON.parse(new TextDecoder().decode(buf));
+    for (const p of data.pages) { byId[p.id] = p; byPath[p.path] = p; }
+    route();
+  } catch (err) {
+    app.innerHTML = '<p id="load">The course material could not be loaded. Reload the page to try again.</p>';
+  }
+})();
+}
+</script>
+</body>
+</html>

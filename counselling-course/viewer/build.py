@@ -82,3 +82,17 @@ assert len(ids) == len(set(ids)), "duplicate page ids"
 with open(OUT, "w", encoding="utf-8") as f:
     json.dump({"modules": modules, "pages": pages}, f, ensure_ascii=False)
 print(len(pages), "pages,", os.path.getsize(OUT) // 1024, "KB ->", OUT)
+
+# Self-contained single page (no fetch, no separate scripts): viewer/dist/index.html
+here = os.path.join(ROOT, "viewer")
+with open(os.path.join(here, "index.html"), encoding="utf-8") as f:
+    html = f.read()
+with open(os.path.join(here, "marked.umd.js"), encoding="utf-8") as f:
+    lib = f.read().replace("</script", "<\\/script")
+blob = json.dumps({"modules": modules, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
+html = html.replace('<script src="marked.umd.js"></script>',
+                    f'<script id="course-data" type="application/json">{blob}</script>\n<script>{lib}</script>')
+os.makedirs(os.path.join(here, "dist"), exist_ok=True)
+with open(os.path.join(here, "dist", "index.html"), "w", encoding="utf-8") as f:
+    f.write(html)
+print("single page:", os.path.getsize(os.path.join(here, "dist", "index.html")) // 1024, "KB")

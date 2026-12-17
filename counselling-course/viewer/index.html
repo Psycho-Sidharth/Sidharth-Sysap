@@ -205,51 +205,61 @@ function search(term) {
     <div class="res">${hits.slice(0, 60).map(h => `<a href="#${h.p.id}"><b>${mark(h.p.title)}</b><small>${h.p.mod ? 'Module ' + h.p.mod + ' · ' + esc(h.p.group) : 'Course documents'}</small>${h.snip ? `<small>…${mark(h.snip)}…</small>` : ''}</a>`).join('')}</div></article></div></div>`;
 }
 
+let cur = null;
+function show(id, frag) {
+  q.value = '';
+  const p = byId[id];
+  cur = p ? id : '';
+  if (p) page(p, frag); else home();
+  try { if (decodeURIComponent(location.hash.slice(1)) !== cur) history.replaceState(null, '', cur ? '#' + cur : location.pathname + location.search); } catch (e) {}
+}
 function route() {
   if (!data) return;
-  const id = decodeURIComponent(location.hash.slice(1));
-  const p = byId[id];
-  if (p) { page(p); return; }
-  if (id && document.getElementById(id)) return;
-  home();
+  let id = '';
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+  if (id === cur) return;
+  show(byId[id] ? id : '');
 }
 
-app.addEventListener('click', e => {
-  const a = e.target.closest('article a[href]');
-  if (!a) return;
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if (!a || !data) return;
   const href = a.getAttribute('href');
-  if (/^[a-z]+:/i.test(href)) return;
-  const art = document.getElementById('art');
+  if (/^[a-z]+:/i.test(href) || href.startsWith('//')) return;
+  e.preventDefault();
   const [file, frag] = href.split('#');
-  if (!file) { if (frag) { e.preventDefault(); const t = document.getElementById(frag); if (t) t.scrollIntoView(); } return; }
+  if (!file) {
+    if (!frag) { show(''); return; }
+    if (byId[frag]) { show(frag); return; }
+    const t = document.getElementById(frag); if (t) t.scrollIntoView();
+    return;
+  }
+  const art = document.getElementById('art');
   const base = (art && art.dataset.path || '').split('/').slice(0, -1);
-  for (const part of file.split('/')) { if (part === '..') base.pop(); else if (part !== '.') base.push(part); }
-  let target = byPath[base.join('/')] || byPath[base.join('/') + '/README.md'] || byPath[base.join('/').replace(/\/$/, '') + '/README.md'];
-  if (target) { e.preventDefault(); if (location.hash.slice(1) === target.id) page(target, frag); else { location.hash = target.id; if (frag) setTimeout(() => { const t = document.getElementById(frag); if (t) t.scrollIntoView(); }, 0); } }
+  for (const part of file.split('/')) { if (part === '..') base.pop(); else if (part && part !== '.') base.push(part); }
+  const key = base.join('/');
+  const target = byPath[key] || byPath[key + '/README.md'];
+  if (target) show(target.id, frag);
 });
 
 let timer;
 q.addEventListener('input', () => {
   clearTimeout(timer);
-  timer = setTimeout(() => { const v = q.value.trim(); if (v.length >= 3) search(v); else if (!v) route(); }, 250);
+  timer = setTimeout(() => { const v = q.value.trim(); if (v.length >= 3) { cur = null; search(v); } else if (!v) show(cur || ''); }, 250);
 });
-window.addEventListener('hashchange', () => { q.value = ''; route(); });
+window.addEventListener('hashchange', route);
 
+function boot(d) {
+  data = d;
+  for (const p of data.pages) { byId[p.id] = p; byPath[p.path] = p; }
+  route();
+}
 (async () => {
   try {
+    const inline = document.getElementById('course-data');
+    if (inline) { boot(JSON.parse(inline.textContent)); return; }
     const r = await fetch('content.json');
-    const total = +r.headers.get('Content-Length') || 0;
-    const reader = r.body.getReader(); const parts = []; let got = 0;
-    for (;;) {
-      const {done, value} = await reader.read();
-      if (done) break;
-      parts.push(value); got += value.length;
-      document.getElementById('load').textContent = `Loading course material… ${(got / 1048576).toFixed(1)} MB${total ? ' of ' + (total / 1048576).toFixed(1) + ' MB' : ''}`;
-    }
-    const buf = new Uint8Array(got); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
-    data = JSON.parse(new TextDecoder().decode(buf));
-    for (const p of data.pages) { byId[p.id] = p; byPath[p.path] = p; }
-    route();
+    boot(await r.json());
   } catch (err) {
     app.innerHTML = '<p id="load">The course material could not be loaded. Reload the page to try again.</p>';
   }

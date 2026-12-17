@@ -1,0 +1,3 @@
+{
+  "_readme": "Map a page id to a video to show a 'Watch video' button on that lesson. Use an https URL to an MP4 or HLS stream, or put a file in app/src/main/assets/videos/ and write asset:///videos/<file>.mp4. Page ids are shown at the bottom of each page in the app. Example: \"m1-session-01-role-and-scope\": \"asset:///videos/m1-s01.mp4\""
+}

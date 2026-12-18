@@ -2,8 +2,8 @@ package org.counsellingcell.lms.data
 
 import android.content.Context
 import android.database.sqlite.SQLiteConstraintException
-import android.util.Base64
 import java.security.MessageDigest
+import java.util.Base64
 import java.security.SecureRandom
 import javax.crypto.SecretKeyFactory
 import javax.crypto.spec.PBEKeySpec
@@ -15,14 +15,14 @@ object Passwords {
 
     fun newSalt(): String {
         val b = ByteArray(16).also { SecureRandom().nextBytes(it) }
-        return Base64.encodeToString(b, Base64.NO_WRAP)
+        return Base64.getEncoder().encodeToString(b)
     }
 
     fun hash(password: String, salt: String): String {
-        val spec = PBEKeySpec(password.toCharArray(), Base64.decode(salt, Base64.NO_WRAP), ITERATIONS, KEY_BITS)
+        val spec = PBEKeySpec(password.toCharArray(), Base64.getDecoder().decode(salt), ITERATIONS, KEY_BITS)
         val key = SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256").generateSecret(spec).encoded
         spec.clearPassword()
-        return Base64.encodeToString(key, Base64.NO_WRAP)
+        return Base64.getEncoder().encodeToString(key)
     }
 
     fun matches(password: String, salt: String, expected: String): Boolean =

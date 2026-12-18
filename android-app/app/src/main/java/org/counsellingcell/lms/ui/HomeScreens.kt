@@ -27,10 +27,10 @@ import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PlayCircle
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.WorkspacePremium
-import androidx.compose.material.icons.outlined.Assignment
+import androidx.compose.material.icons.automirrored.outlined.Assignment
 import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.Groups
-import androidx.compose.material.icons.outlined.MenuBook
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Quiz
 import androidx.compose.material.icons.outlined.RadioButtonUnchecked
 import androidx.compose.material.icons.outlined.TheaterComedy
@@ -88,9 +88,9 @@ fun LmsTopBar(title: String, onBack: (() -> Unit)? = null, actions: @Composable 
 fun Loading() = Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
 
 fun groupIcon(group: String): ImageVector = when (group) {
-    "Lessons" -> Icons.Outlined.MenuBook
+    "Lessons" -> Icons.AutoMirrored.Outlined.MenuBook
     "Practice" -> Icons.Outlined.TheaterComedy
-    "Assessment" -> Icons.Outlined.Assignment
+    "Assessment" -> Icons.AutoMirrored.Outlined.Assignment
     "Mentorship" -> Icons.Outlined.Groups
     else -> Icons.Outlined.Description
 }

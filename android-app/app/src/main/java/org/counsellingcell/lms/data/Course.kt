@@ -69,6 +69,12 @@ class Course(
     companion object {
         fun load(context: Context): Course {
             val text = context.assets.open("course.json").bufferedReader().use { it.readText() }
+            val videos = runCatching { context.assets.open("videos.json").bufferedReader().use { it.readText() } }.getOrNull()
+            return parse(text, videos)
+        }
+
+        /** Builds the course from the text of course.json and, optionally, videos.json. */
+        fun parse(text: String, videosText: String? = null): Course {
             val root = JSONObject(text)
 
             val modules = root.getJSONArray("modules").objects().map {
@@ -97,12 +103,10 @@ class Course(
                     )
                 }
             }
-            val videos = try {
-                val v = JSONObject(context.assets.open("videos.json").bufferedReader().use { it.readText() })
+            val videos = runCatching {
+                val v = JSONObject(videosText!!)
                 v.keys().asSequence().filter { !it.startsWith("_") }.associateWith { v.getString(it) }
-            } catch (e: Exception) {
-                emptyMap()
-            }
+            }.getOrDefault(emptyMap())
             return Course(modules, pages, explainers, quizzes, videos)
         }
     }
